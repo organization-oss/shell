@@ -5,7 +5,7 @@ set -euo pipefail
 VERSION="${SB_VERSION:-0.3.1}"
 GITEA_URL="${SB_GITEA_URL:-${GITEA_URL:-http://gitea:3000}}"
 if [[ -n "${GITHUB_ACTIONS:-}" ]]; then
-  BASE_URL="${SB_BASE_URL:-https://raw.githubusercontent.com/gardusi-gustavo/package-sh}"
+  BASE_URL="${SB_BASE_URL:-https://raw.githubusercontent.com/organization-oss/package-sh}"
 else
   BASE_URL="${SB_BASE_URL:-$GITEA_URL/gardusi-gustavo/package-sh}"
 fi
@@ -152,7 +152,7 @@ deps_list() {
 asset_url() {
   local path="$1"
   if [[ -n "${GITHUB_ACTIONS:-}" ]]; then
-    printf '%s/%s/%s\n' "${SB_RAW_URL:-https://raw.githubusercontent.com/gardusi-gustavo/package-sh}" "$TAG" "$path"
+    printf '%s/%s/%s\n' "${SB_RAW_URL:-https://raw.githubusercontent.com/organization-oss/package-sh}" "$TAG" "$path"
   else
     printf '%s/raw/tag/%s/%s\n' "$BASE_URL" "$TAG" "$path"
   fi

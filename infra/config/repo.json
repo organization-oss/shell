@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "name": "package-sh",
-  "organization": "gardusi-gustavo",
+  "organization": "organization-oss",
   "layer": 1,
   "kind": "template",
   "visibility": "public",
